@@ -25,6 +25,7 @@ import '../CSS/menu.css';
 import facebook from '../components/images/facebook.png';
 import github from '../components/images/github.png';
 import gmail from '../components/images/gmail.png';
+import linkedin from '../components/images/linkedin.png';
 import {
   prismOutline,
   micCircleOutline,
@@ -415,6 +416,9 @@ const Home: React.FC = () => {
                 </a>
                 <a href="https://github.com/ArkDriveDev" target="_blank" rel="noopener noreferrer">
                   <img src={github} alt="GitHub" className="social-icon" />
+                </a>
+                <a href="https://www.linkedin.com/in/arky-roel-balaga-b79a09456/" target="_blank" rel="noopener noreferrer">
+                  <img src={linkedin} alt="LinkedIn" className="social-icon" />
                 </a>
                 <a href="mailto:Arkyroel147@gmail.com">
                   <img src={gmail} alt="Gmail" className="social-icon" />
