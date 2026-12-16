@@ -1,2 +1,26 @@
 /* For information on how to create your own theme, please see:
 http://ionicframework.com/docs/theming/ */
+
+:root {
+  --bg-primary: #170b1e;
+  --bg-secondary: #23112b;
+  --surface-glass: rgba(38, 18, 52, 0.72);
+  --surface-card: rgba(255, 255, 255, 0.045);
+  --surface-card-hover: rgba(126, 87, 194, 0.14);
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-accent: rgba(157, 122, 234, 0.5);
+  --accent-primary: #9d7aea;
+  --accent-secondary: #64ffda;
+  --text-primary: #f8fafc;
+  --text-secondary: rgba(226, 232, 240, 0.8);
+  --text-muted: rgba(196, 188, 214, 0.68);
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+body,
+ion-app {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
