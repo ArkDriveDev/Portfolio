@@ -1,20 +1,21 @@
 /* Education Section */
 .education-section {
-  padding: 20px;
-  margin-top: 30px;
-  border-top: 3px solid rgba(255, 255, 255, 0.2);
+  width: 100%;
+  padding: 64px 24px 80px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .education-container {
-  max-width: 800px;
+  max-width: 860px;
   margin: 0 auto;
   text-align: center;
 }
 
 .education-title {
-  color: #fff;
-  font-size: 2rem;
-  margin-bottom: 30px;
+  color: #ffffff;
+  font-size: clamp(1.75rem, 2.8vw, 2.25rem);
+  font-weight: 700;
+  margin: 0 0 36px 0;
   text-transform: uppercase;
   letter-spacing: 2px;
 }
@@ -22,53 +23,60 @@
 .education-list {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 18px;
+  text-align: left;
 }
 
 .education-item {
-  background: rgba(255, 255, 255, 0.05);
-  padding: 20px;
-  border-radius: 10px;
+  background: rgba(34, 15, 48, 0.65);
+  padding: 22px 26px;
+  border-radius: 16px;
   border: 1px solid rgba(255, 255, 255, 0.1);
-  transition: transform 0.3s ease, background 0.3s ease;
+  border-left: 4px solid #9d7aea;
+  transition: transform 0.25s ease, background 0.25s ease, border-color 0.25s ease;
 }
 
 .education-item:hover {
-  transform: translateY(-5px);
-  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-3px);
+  background: rgba(48, 22, 68, 0.82);
+  border-color: rgba(157, 122, 234, 0.45);
+  border-left-color: #64ffda;
 }
 
 .education-item h3 {
-  color: #7e57c2;
-  margin: 0 0 10px 0;
-  font-size: 1.3rem;
+  color: #b794f4;
+  margin: 0 0 6px 0;
+  font-size: 0.9rem;
+  font-family: var(--font-mono);
   font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
 }
 
 .education-school {
-  color: #fff;
-  margin: 5px 0;
-  font-size: 1.1rem;
-  font-weight: 500;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+  font-size: 1.18rem;
+  font-weight: 600;
 }
 
 .education-status {
-  color: #a0a0a0;
-  margin: 5px 0;
+  color: rgba(226, 232, 240, 0.7);
+  margin: 0;
+  font-size: 0.92rem;
   font-style: italic;
 }
 
-/* Responsive design for education section */
 @media (max-width: 768px) {
-  .education-item {
-    padding: 15px;
+  .education-section {
+    padding: 48px 16px 64px;
   }
 
-  .education-item h3 {
-    font-size: 1.1rem;
+  .education-item {
+    padding: 18px 20px;
   }
 
   .education-school {
-    font-size: 1rem;
+    font-size: 1.05rem;
   }
 }
