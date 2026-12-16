@@ -11,11 +11,30 @@ import {
 } from '@ionic/react';
 import '../CSS/Status.css';
 
-const Status: React.FC = () => {
+interface StatusProps {
+  onClose?: () => void;
+}
+
+const Status: React.FC<StatusProps> = ({ onClose }) => {
   return (
-    <IonCard className="status-card">
+    <IonCard className="status-card" onClick={(e) => e.stopPropagation()}>
       <IonCardHeader className="status-header">
-        <IonCardTitle className="status-title">Status Open</IonCardTitle>
+        <div className="status-header-top">
+          <div>
+            <IonCardTitle className="status-title">Status Open</IonCardTitle>
+            <p className="status-subtitle">Available for freelance &amp; collaborations</p>
+          </div>
+          {onClose && (
+            <button
+              type="button"
+              className="status-close-btn"
+              onClick={onClose}
+              aria-label="Close status card"
+            >
+              ×
+            </button>
+          )}
+        </div>
       </IonCardHeader>
 
       <IonCardContent className="status-content">
