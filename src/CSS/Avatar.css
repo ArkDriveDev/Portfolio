@@ -254,22 +254,22 @@
 /* Hover Popover */
 .hover-popover {
   position: absolute;
-  top: -25px;
-  right: -25px;
-  background: linear-gradient(45deg, #1a1717, #e2e3e4, #96ceb4);
-  background-size: 300% 300%;
-  animation: gradientShift 3s ease infinite, blinkFade 2s ease-in-out infinite;
-  color: white;
-  padding: 8px 12px;
-  border-radius: 20px;
-  font-size: 14px;
+  top: -28px;
+  right: -28px;
+  background: linear-gradient(135deg, #2a1435, #6c46a8);
+  background-size: 200% 200%;
+  animation: gradientShift 3s ease infinite, blinkFade 2.2s ease-in-out infinite;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
   font-weight: 600;
   white-space: nowrap;
   z-index: 20;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(196, 181, 253, 0.45);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
 }
 
 /* Pointer on the left side */

@@ -1,158 +1,169 @@
 /* ================= General Layout Styles ================= */
-.header {
-  position: fixed;
-  bottom: 0;
-  left: 50px;
-  width: 100%;
-  padding: 15px 0;
-  background: rgba(27, 0, 39, 0.3);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  z-index: 10;
-}
-
-.header p {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 16px;
-  font-weight: 400;
-  letter-spacing: 0.5px;
-}
-
 .header-toolbar {
-  --background: rgba(27, 0, 39, 0.3);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  --background: rgba(23, 11, 30, 0.78);
+  --border-color: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-/* ================= Footer ================= */
-.footer {
-  position: fixed;
-  bottom: 0;
-  left: 0;
+.header-title {
+  color: rgba(248, 250, 252, 0.94);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+}
+
+.header-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-right: 12px;
+}
+
+.header-nav-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: rgba(226, 232, 240, 0.78);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.header-nav-btn:hover {
+  color: #ffffff;
+  background: rgba(157, 122, 234, 0.16);
+  border-color: rgba(157, 122, 234, 0.35);
+}
+
+/* ================= Page Shell & Hero ================= */
+.portfolio-shell {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at 15% 15%, rgba(126, 87, 194, 0.22), transparent 45%),
+    radial-gradient(circle at 85% 25%, rgba(100, 255, 218, 0.09), transparent 40%),
+    radial-gradient(circle at 50% 80%, rgba(157, 122, 234, 0.12), transparent 50%),
+    #170b1e;
+}
+
+.home-content-wrapper {
   width: 100%;
-  text-align: center;
-  padding: 15px 0;
-  background: rgba(0, 0, 0, 0.3);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  z-index: 10;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
 }
 
-.footer-content {
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: 48px;
+}
+
+.main-content {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 32px;
+}
+
+/* ================= Footer ================= */
+.footer {
+  margin-top: auto;
+  width: 100%;
+  text-align: center;
+  padding: 28px 20px 36px;
+  background: rgba(16, 7, 22, 0.85);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
 }
 
 .footer p {
   margin: 0;
-  color: rgba(255, 255, 255, 0.7);
-  font-size: 14px;
+  color: rgba(226, 232, 240, 0.72);
+  font-size: 0.9rem;
   font-weight: 400;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.3px;
 }
 
 .social-icons {
   display: flex;
-  gap: 15px;
+  gap: 18px;
   justify-content: center;
+  align-items: center;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: 10px;
+  transition: background 0.25s ease;
+}
+
+.social-icons a:hover {
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .social-icon {
   width: 24px;
   height: 24px;
-  transition: transform 0.3s ease, opacity 0.3s ease;
-  opacity: 0.7;
-  /* Added subtle glow effect */
-  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.3));
+  transition: transform 0.25s ease, opacity 0.25s ease, filter 0.25s ease;
+  opacity: 0.82;
+  filter: drop-shadow(0 0 2px rgba(255, 255, 255, 0.25));
 }
 
-.social-icon:hover {
-  transform: scale(1.2);
+.social-icons a:hover .social-icon {
+  transform: scale(1.16);
   opacity: 1;
-  /* Enhanced glow on hover */
-  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.5));
+  filter: drop-shadow(0 0 6px rgba(157, 122, 234, 0.6));
 }
 
-/* For smaller screens */
-@media (max-width: 768px) {
-  .footer-content {
-    gap: 8px;
+/* ================= Responsive ================= */
+@media (max-width: 960px) {
+  .home-content-wrapper {
+    padding: 32px 20px 48px;
   }
-  
-  .social-icons {
-    gap: 12px;
-  }
-  
-  .social-icon {
-    width: 20px;
-    height: 20px;
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
   }
 }
 
-
-/* ================= Vertical Lines Between Sections ================= */
-.home-content-wrapper {
-  position: relative;
-}
-
-.home-content-wrapper::after {
-  content: '';
-  position: absolute;
-  top: 90px;
-  right: 0;
-  height: 80%;
-  width: 6px;
-  background: linear-gradient(to bottom,
-      rgba(255, 255, 255, 0.1) 0%,
-      rgba(255, 255, 255, 0.3) 50%,
-      rgba(255, 255, 255, 0.1) 100%);
-  z-index: 10;
-}
-
-.projects-section,
-.education-section {
-  position: relative;
-}
-
-.projects-section::before,
-.education-section::before {
-  content: '';
-  position: absolute;
-  top: 90px;
-  left: 0;
-  height: 80%;
-  width: 6px;
-  background: linear-gradient(to bottom,
-      rgba(255, 255, 255, 0.1) 0%,
-      rgba(255, 255, 255, 0.3) 50%,
-      rgba(255, 255, 255, 0.1) 100%);
-  z-index: 10;
-}
-
-.main-content {
-  padding-right: 15px;
-}
-
-.projects-container,
-.education-container {
-  padding-left: 20px;
-}
-
-/* For mobile devices */
-@media (max-width: 1024px) {
-  .home-content-wrapper::after,
-  .projects-section::before,
-  .education-section::before {
+@media (max-width: 600px) {
+  .header-nav-links {
     display: none;
   }
 
-  .main-content,
-  .projects-container,
-  .education-container {
-    padding: 0;
+  .home-content-wrapper {
+    padding: 24px 16px 40px;
+  }
+
+  .social-icons {
+    gap: 14px;
+  }
+
+  .social-icon {
+    width: 22px;
+    height: 22px;
   }
 }
