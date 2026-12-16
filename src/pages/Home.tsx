@@ -409,7 +409,7 @@ const Home: React.FC = () => {
           {/* Footer */}
            <div className="footer">
             <div className="footer-content">
-              <p>© 2025 Arky Roel U. Balaga. All Rights Reserved</p>
+              <p>© 2026 Arky Roel U. Balaga. All Rights Reserved</p>
               <div className="social-icons">
                 <a href="https://www.facebook.com/princess.psyche.501" target="_blank" rel="noopener noreferrer">
                   <img src={facebook} alt="Facebook" className="social-icon" />
