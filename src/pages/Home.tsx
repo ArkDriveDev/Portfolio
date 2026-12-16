@@ -41,7 +41,8 @@ import {
   hardwareChipOutline,
   barChartOutline,
   bluetoothOutline,
-  batteryChargingOutline
+  batteryChargingOutline,
+  desktopOutline
 } from 'ionicons/icons';
 import Modal from '../components/Modal';
 
@@ -145,6 +146,30 @@ const Home: React.FC = () => {
         { icon: hardwareChipOutline, tooltip: 'IoT Ammonia Monitoring' },
         { icon: bluetoothOutline, tooltip: 'Bluetooth Classic Sync' },
         { icon: batteryChargingOutline, tooltip: 'Portable Device' }
+      ]
+    },
+    {
+      name: 'Taxmap-Admin',
+      type: 'Personal Projects',
+      date: 'August 2025 - Present',
+      description: 'An admin portal for tax map assessors with analytics, forms, and desktop support',
+      githubUrl: 'https://github.com/ArkDriveDev/Taxmap-Admin',
+      features: [
+        { icon: codeSlashOutline, tooltip: 'App Development' },
+        { icon: mapOutline, tooltip: 'Geolocation / Mapping' },
+        { icon: barChartOutline, tooltip: 'Analytics Dashboard' },
+        { icon: desktopOutline, tooltip: 'Desktop App (Electron)' }
+      ]
+    },
+    {
+      name: 'Taxmap',
+      type: 'Personal Projects',
+      date: 'July 2025 - Present',
+      description: 'A tax mapping web app for property assessors',
+      githubUrl: 'https://github.com/ArkDriveDev/Taxmap',
+      features: [
+        { icon: codeSlashOutline, tooltip: 'Web Development' },
+        { icon: mapOutline, tooltip: 'Geolocation / Mapping' }
       ]
     },
     {
