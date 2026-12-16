@@ -37,7 +37,11 @@ import {
   homeOutline,
   schoolOutline,
   folderOpenOutline,
-  closeOutline
+  closeOutline,
+  hardwareChipOutline,
+  barChartOutline,
+  bluetoothOutline,
+  sunnyOutline
 } from 'ionicons/icons';
 import Modal from '../components/Modal';
 
@@ -117,6 +121,32 @@ const Home: React.FC = () => {
 
   // Projects data constructor
   const projectsData = [
+    {
+      name: 'AmmoniSense-Admin',
+      type: 'Northern Bukidnon State College',
+      date: 'June 2026 - Present',
+      description: 'Admin portal for a solar-powered IoT ammonia detection and monitoring system for swine farm waste management',
+      githubUrl: 'https://github.com/ArkDriveDev/AmmoniSense-Admin',
+      features: [
+        { icon: codeSlashOutline, tooltip: 'App Development' },
+        { icon: hardwareChipOutline, tooltip: 'IoT Ammonia Monitoring' },
+        { icon: barChartOutline, tooltip: 'Analytics Dashboard' },
+        { icon: mapOutline, tooltip: 'Geolocation / Mapping' }
+      ]
+    },
+    {
+      name: 'AmmoniSense-User',
+      type: 'Northern Bukidnon State College',
+      date: 'June 2026 - Present',
+      description: 'User app for a solar-powered IoT ammonia detection and monitoring system for swine farm waste management',
+      githubUrl: 'https://github.com/ArkDriveDev/AmmoniSense-User',
+      features: [
+        { icon: codeSlashOutline, tooltip: 'App Development' },
+        { icon: hardwareChipOutline, tooltip: 'IoT Ammonia Monitoring' },
+        { icon: bluetoothOutline, tooltip: 'BLE Sensor Sync' },
+        { icon: sunnyOutline, tooltip: 'Solar-Powered System' }
+      ]
+    },
     {
       name: 'Somacord',
       type: 'Personal Projects',
