@@ -41,7 +41,7 @@ import {
   hardwareChipOutline,
   barChartOutline,
   bluetoothOutline,
-  sunnyOutline
+  batteryChargingOutline
 } from 'ionicons/icons';
 import Modal from '../components/Modal';
 
@@ -125,7 +125,7 @@ const Home: React.FC = () => {
       name: 'AmmoniSense-Admin',
       type: 'Northern Bukidnon State College',
       date: 'June 2026 - Present',
-      description: 'Admin portal for a solar-powered IoT ammonia detection and monitoring system for swine farm waste management',
+      description: 'Admin portal for a portable IoT ammonia detection and monitoring system for swine farm waste management',
       githubUrl: 'https://github.com/ArkDriveDev/AmmoniSense-Admin',
       features: [
         { icon: codeSlashOutline, tooltip: 'App Development' },
@@ -138,13 +138,13 @@ const Home: React.FC = () => {
       name: 'AmmoniSense-User',
       type: 'Northern Bukidnon State College',
       date: 'June 2026 - Present',
-      description: 'User app for a solar-powered IoT ammonia detection and monitoring system for swine farm waste management',
+      description: 'User app for a portable IoT ammonia detection and monitoring system for swine farm waste management',
       githubUrl: 'https://github.com/ArkDriveDev/AmmoniSense-User',
       features: [
         { icon: codeSlashOutline, tooltip: 'App Development' },
         { icon: hardwareChipOutline, tooltip: 'IoT Ammonia Monitoring' },
-        { icon: bluetoothOutline, tooltip: 'BLE Sensor Sync' },
-        { icon: sunnyOutline, tooltip: 'Solar-Powered System' }
+        { icon: bluetoothOutline, tooltip: 'Bluetooth Classic Sync' },
+        { icon: batteryChargingOutline, tooltip: 'Portable Device' }
       ]
     },
     {
